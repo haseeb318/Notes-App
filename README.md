@@ -1,3 +1,9 @@
+# NotesApp
+
+A simple notes application built with Next.js. It provides a clean UI for creating and managing notes, and exposes a small API surface for note operations.
+
+This project intentionally connects directly to the DBMS without an ORM, to keep the data layer transparent and lightweight.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
